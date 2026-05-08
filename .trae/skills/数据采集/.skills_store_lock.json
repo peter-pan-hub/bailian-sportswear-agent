@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "skills": {
+    "web-scraper": {
+      "name": "Web Scraper",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=web-scraper",
+      "source": "skillhub",
+      "version": "0.1.1"
+    },
+    "web-crawler": {
+      "name": "Web Crawler",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=web-crawler",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "smart-crawler": {
+      "name": "Smart Crawler",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=smart-crawler",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "crawl4ai-skill": {
+      "name": "Crawl4ai Skill",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=crawl4ai-skill",
+      "source": "skillhub",
+      "version": "1.0.10"
+    },
+    "playwright-scraper": {
+      "name": "Playwright Scraper",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=playwright-scraper",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "deep-scraper": {
+      "name": "Deep Scraper",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=deep-scraper",
+      "source": "skillhub",
+      "version": "1.0.1"
+    },
+    "playwright": {
+      "name": "Playwright (Automation + MCP + Scraper)",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=playwright",
+      "source": "skillhub",
+      "version": "1.0.3"
+    },
+    "wechat-article-scraper": {
+      "name": "微信公众号文章抓取",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=wechat-article-scraper",
+      "source": "skillhub",
+      "version": "1.1.1"
+    },
+    "content-hunter": {
+      "name": "内容捕手 Content Hunter",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=content-hunter",
+      "source": "skillhub",
+      "version": "1.1.0"
+    },
+    "xhs-crawler-xie": {
+      "name": "Openclaw封装Skill",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=xhs-crawler-xie",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "reddit-scraper": {
+      "name": "Reddit Scraper",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=reddit-scraper",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "instagram-scraper": {
+      "name": "Instagram Scraper",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=instagram-scraper",
+      "source": "skillhub",
+      "version": "1.0.7"
+    },
+    "ecommerce-scraper": {
+      "name": "Ecommerce Scraper",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=ecommerce-scraper",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "amazon-scraper": {
+      "name": "Amazon Scraper",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=amazon-scraper",
+      "source": "skillhub",
+      "version": "3.4.1"
+    },
+    "news-crawler": {
+      "name": "News Crawler",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=news-crawler",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "ai-research-scraper": {
+      "name": "Ai Research Scraper",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=ai-research-scraper",
+      "source": "skillhub",
+      "version": "1.8.14"
+    },
+    "imap-smtp-email": {
+      "name": "imap-smtp-email",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=imap-smtp-email",
+      "source": "skillhub",
+      "version": "0.0.13"
+    },
+    "youtube-watcher": {
+      "name": "YouTube Watcher",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=youtube-watcher",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "youtube-transcript": {
+      "name": "YouTube Transcript",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=youtube-transcript",
+      "source": "skillhub",
+      "version": "1.0.1"
+    },
+    "paper-fetcher": {
+      "name": "Academic Paper Fetcher",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=paper-fetcher",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "arxiv-paper-reviews": {
+      "name": "arXiv Paper Reviews",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=arxiv-paper-reviews",
+      "source": "skillhub",
+      "version": "1.0.6"
+    },
+    "ddg-web-search": {
+      "name": "DuckDuckGo Web Search",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=ddg-web-search",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "industry-stock-tracker": {
+      "name": "Stock/Industry Tracker",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=industry-stock-tracker",
+      "source": "skillhub",
+      "version": "1.0.2"
+    },
+    "jx76-industry-insight": {
+      "name": "Industry Insight - 行业洞察分析",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=jx76-industry-insight",
+      "source": "skillhub",
+      "version": "1.0.1"
+    },
+    "business-writing": {
+      "name": "Business Writing",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=business-writing",
+      "source": "skillhub",
+      "version": "0.1.0"
+    },
+    "market-research-agent": {
+      "name": "Market Research Agent",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=market-research-agent",
+      "source": "skillhub",
+      "version": "1.0.0"
+    }
+  }
+}

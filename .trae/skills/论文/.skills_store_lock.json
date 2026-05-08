@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "skills": {
+    "paper-assistant": {
+      "name": "paper-assistant",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=paper-assistant",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "paper-engineering-assistant": {
+      "name": "Paper Engineering Assistant",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=paper-engineering-assistant",
+      "source": "skillhub",
+      "version": "1.0.1"
+    },
+    "paper-check": {
+      "name": "paper-check",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=paper-check",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "paper-originality-studio": {
+      "name": "paper-originality-studio",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=paper-originality-studio",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "academic-writing-assistant": {
+      "name": "Academic Writing Assistant",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=academic-writing-assistant",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "academic-literature-search": {
+      "name": "Academic Literature Search",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=academic-literature-search",
+      "source": "skillhub",
+      "version": "0.1.3"
+    },
+    "academic-researcher": {
+      "name": "Academic Researcher",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=academic-researcher",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "academic-paper-finder": {
+      "name": "Academic Paper Finder",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=academic-paper-finder",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "academic-research-conflict": {
+      "name": "Academic Research Conflict",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=academic-research-conflict",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "paper-reader-deep": {
+      "name": "Paper Reader Deep",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=paper-reader-deep",
+      "source": "skillhub",
+      "version": "0.1.1"
+    },
+    "paper-digest": {
+      "name": "Paper Digest",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=paper-digest",
+      "source": "skillhub",
+      "version": "0.0.2"
+    },
+    "paper-compare": {
+      "name": "Paper Compare",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=paper-compare",
+      "source": "skillhub",
+      "version": "1.2.1"
+    },
+    "paperzilla": {
+      "name": "Paperzilla",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=paperzilla",
+      "source": "skillhub",
+      "version": "0.1.0"
+    },
+    "paperbanana": {
+      "name": "PaperBanana",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=paperbanana",
+      "source": "skillhub",
+      "version": "0.1.0"
+    },
+    "academic-citation-manager": {
+      "name": "Academic Citation Manager",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=academic-citation-manager",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "academic-formula-converter": {
+      "name": "Academic Formula Converter",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=academic-formula-converter",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "paper-pdf-two-pass-review": {
+      "name": "PaperRead-Skills",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=paper-pdf-two-pass-review",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "academic-survey-self-improve": {
+      "name": "Academic Survey Self Improve",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=academic-survey-self-improve",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "academic-deep-research-pro": {
+      "name": "Academic Deep Research Pro",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=academic-deep-research-pro",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "academic-mentor": {
+      "name": "Academic Mentor",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=academic-mentor",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "academic-press-release-writing": {
+      "name": "Academic Press Release Writing",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=academic-press-release-writing",
+      "source": "skillhub",
+      "version": "1.0.0"
+    }
+  }
+}

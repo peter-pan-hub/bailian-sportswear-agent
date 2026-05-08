@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "skills": {
+    "ppt-workflow": {
+      "name": "PPT Workflow",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=ppt-workflow",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "pptx-generator": {
+      "name": "Pptx Generator",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=pptx-generator",
+      "source": "skillhub",
+      "version": "1.0.2"
+    },
+    "ppt-maker": {
+      "name": "AI PPT Generator",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=ppt-maker",
+      "source": "skillhub",
+      "version": "1.0.3"
+    },
+    "ppt-outline": {
+      "name": "PPT Outline",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=ppt-outline",
+      "source": "skillhub",
+      "version": "1.4.1"
+    },
+    "ppt-generator-skill": {
+      "name": "ppt-generator-skill",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=ppt-generator-skill",
+      "source": "skillhub",
+      "version": "1.0.2"
+    },
+    "image-vision": {
+      "name": "Image Vision",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=image-vision",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "image-reader": {
+      "name": "image-reader",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=image-reader",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "chart-image": {
+      "name": "Chart Image",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=chart-image",
+      "source": "skillhub",
+      "version": "2.6.35"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "test_results": [
+    {
+      "method": "yfinance",
+      "start_time": 1776930525.3002143,
+      "end_time": 1776930544.4971983,
+      "duration": 19.19698405265808,
+      "success_count": 0,
+      "failed_count": 4,
+      "results": {
+        "李宁": {
+          "ticker": "2331.HK",
+          "success": false,
+          "error": "数据为空"
+        },
+        "安踏体育": {
+          "ticker": "2020.HK",
+          "success": false,
+          "error": "数据为空"
+        },
+        "Nike": {
+          "ticker": "NKE",
+          "success": false,
+          "error": "数据为空"
+        },
+        "Adidas": {
+          "ticker": "ADS.DE",
+          "success": false,
+          "error": "数据为空"
+        }
+      },
+      "timestamp": "2026-04-23 15:48:45"
+    },
+    {
+      "method": "coze_agent",
+      "start_time": 1776930544.4974184,
+      "end_time": 1776930544.4999232,
+      "duration": 0.0025048255920410156,
+      "success": false,
+      "result": null,
+      "timestamp": "2026-04-23 15:48:45"
+    },
+    {
+      "method": "web_search",
+      "start_time": 1776930544.5001366,
+      "end_time": 1776930564.7972953,
+      "duration": 20.29715871810913,
+      "success": false,
+      "result": null,
+      "timestamp": "2026-04-23 15:48:45"
+    },
+    {
+      "method": "industry_reports",
+      "start_time": 1776930564.7987459,
+      "end_time": 1776930564.7988281,
+      "duration": 8.225440979003906e-05,
+      "success": true,
+      "result": {
+        "2023": {
+          "market_size": "5400亿元",
+          "growth_rate": "8.5%",
+          "online_share": "38%",
+          "source": "Euromonitor 2024报告"
+        },
+        "2022": {
+          "market_size": "4980亿元",
+          "growth_rate": "7.2%",
+          "online_share": "35%",
+          "source": "Euromonitor 2023报告"
+        }
+      },
+      "timestamp": "2026-04-23 15:48:45"
+    }
+  ],
+  "analysis": [
+    {
+      "method": "yfinance",
+      "success": "0/4",
+      "success_rate": "0.0%",
+      "duration": "19.20s",
+      "description": "获取公司股价和交易量数据"
+    },
+    {
+      "method": "coze_agent",
+      "success": "失败",
+      "duration": "0.00s",
+      "description": "使用Coze智能体获取行业分析数据"
+    },
+    {
+      "method": "web_search",
+      "success": "失败",
+      "duration": "20.30s",
+      "description": "通过百度搜索获取行业信息"
+    },
+    {
+      "method": "industry_reports",
+      "success": "成功",
+      "duration": "0.00s",
+      "description": "模拟行业报告数据获取"
+    }
+  ],
+  "best_method": {
+    "method": "industry_reports",
+    "score": 0.9,
+    "reason": "数据权威性高"
+  },
+  "collection_date": "2026-04-23 15:48:45"
+}

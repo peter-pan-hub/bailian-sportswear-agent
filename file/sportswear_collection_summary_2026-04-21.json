@@ -1,0 +1,167 @@
+{
+  "collection_date": "2026-04-21",
+  "total_success": 4,
+  "total_failed": 18,
+  "success_details": [
+    {
+      "category": "industry_statistics",
+      "filepath": "D:\\panze（用户分身）\\user\\trae\\file\\sportswear_industry_statistics_20260421_210449.xlsx",
+      "sheets": [
+        "industry_market_size",
+        "company_count"
+      ]
+    },
+    {
+      "category": "market_research",
+      "filepath": "D:\\panze（用户分身）\\user\\trae\\file\\sportswear_market_research_20260421_210450.xlsx",
+      "sheets": [
+        "consumer_age_distribution",
+        "ecommerce_sales"
+      ]
+    },
+    {
+      "category": "technology_data",
+      "filepath": "D:\\panze（用户分身）\\user\\trae\\file\\sportswear_technology_data_20260421_210450.xlsx",
+      "sheets": [
+        "patent_count",
+        "rnd_expense"
+      ]
+    },
+    {
+      "category": "investment_data",
+      "filepath": "D:\\panze（用户分身）\\user\\trae\\file\\sportswear_investment_data_20260421_210450.xlsx",
+      "sheets": [
+        "investment_events"
+      ]
+    }
+  ],
+  "failed_details": [
+    {
+      "data_type": "company_financials",
+      "company": "李宁",
+      "ticker": "2331.HK",
+      "reason": "股价数据为空，可能股票代码错误或数据不可用",
+      "solution": "检查股票代码，尝试其他数据源如东方财富、新浪财经"
+    },
+    {
+      "data_type": "company_info",
+      "company": "李宁",
+      "ticker": "2331.HK",
+      "reason": "获取公司信息失败: Too Many Requests. Rate limited. Try after a while.",
+      "solution": "尝试其他API或直接从公司官网获取年报"
+    },
+    {
+      "data_type": "company_financials",
+      "company": "安踏体育",
+      "ticker": "2020.HK",
+      "reason": "股价数据为空，可能股票代码错误或数据不可用",
+      "solution": "检查股票代码，尝试其他数据源如东方财富、新浪财经"
+    },
+    {
+      "data_type": "company_info",
+      "company": "安踏体育",
+      "ticker": "2020.HK",
+      "reason": "获取公司信息失败: Too Many Requests. Rate limited. Try after a while.",
+      "solution": "尝试其他API或直接从公司官网获取年报"
+    },
+    {
+      "data_type": "company_financials",
+      "company": "特步国际",
+      "ticker": "1368.HK",
+      "reason": "股价数据为空，可能股票代码错误或数据不可用",
+      "solution": "检查股票代码，尝试其他数据源如东方财富、新浪财经"
+    },
+    {
+      "data_type": "company_info",
+      "company": "特步国际",
+      "ticker": "1368.HK",
+      "reason": "获取公司信息失败: Too Many Requests. Rate limited. Try after a while.",
+      "solution": "尝试其他API或直接从公司官网获取年报"
+    },
+    {
+      "data_type": "company_financials",
+      "company": "Nike",
+      "ticker": "NKE",
+      "reason": "股价数据为空，可能股票代码错误或数据不可用",
+      "solution": "检查股票代码，尝试其他数据源如东方财富、新浪财经"
+    },
+    {
+      "data_type": "company_info",
+      "company": "Nike",
+      "ticker": "NKE",
+      "reason": "获取公司信息失败: Too Many Requests. Rate limited. Try after a while.",
+      "solution": "尝试其他API或直接从公司官网获取年报"
+    },
+    {
+      "data_type": "company_financials",
+      "company": "Adidas",
+      "ticker": "ADS.DE",
+      "reason": "股价数据为空，可能股票代码错误或数据不可用",
+      "solution": "检查股票代码，尝试其他数据源如东方财富、新浪财经"
+    },
+    {
+      "data_type": "company_info",
+      "company": "Adidas",
+      "ticker": "ADS.DE",
+      "reason": "获取公司信息失败: Too Many Requests. Rate limited. Try after a while.",
+      "solution": "尝试其他API或直接从公司官网获取年报"
+    },
+    {
+      "data_type": "company_financials",
+      "company": "361度",
+      "ticker": "1361.HK",
+      "reason": "股价数据为空，可能股票代码错误或数据不可用",
+      "solution": "检查股票代码，尝试其他数据源如东方财富、新浪财经"
+    },
+    {
+      "data_type": "company_info",
+      "company": "361度",
+      "ticker": "1361.HK",
+      "reason": "获取公司信息失败: Too Many Requests. Rate limited. Try after a while.",
+      "solution": "尝试其他API或直接从公司官网获取年报"
+    },
+    {
+      "data_type": "company_financials",
+      "company": "露露柠檬",
+      "ticker": "LULU",
+      "reason": "股价数据为空，可能股票代码错误或数据不可用",
+      "solution": "检查股票代码，尝试其他数据源如东方财富、新浪财经"
+    },
+    {
+      "data_type": "company_info",
+      "company": "露露柠檬",
+      "ticker": "LULU",
+      "reason": "获取公司信息失败: Too Many Requests. Rate limited. Try after a while.",
+      "solution": "尝试其他API或直接从公司官网获取年报"
+    },
+    {
+      "data_type": "company_financials",
+      "company": "Under Armour",
+      "ticker": "UA",
+      "reason": "股价数据为空，可能股票代码错误或数据不可用",
+      "solution": "检查股票代码，尝试其他数据源如东方财富、新浪财经"
+    },
+    {
+      "data_type": "company_info",
+      "company": "Under Armour",
+      "ticker": "UA",
+      "reason": "获取公司信息失败: Too Many Requests. Rate limited. Try after a while.",
+      "solution": "尝试其他API或直接从公司官网获取年报"
+    },
+    {
+      "data_type": "company_financials",
+      "company": "Puma",
+      "ticker": "PUM.DE",
+      "reason": "股价数据为空，可能股票代码错误或数据不可用",
+      "solution": "检查股票代码，尝试其他数据源如东方财富、新浪财经"
+    },
+    {
+      "data_type": "company_info",
+      "company": "Puma",
+      "ticker": "PUM.DE",
+      "reason": "获取公司信息失败: Too Many Requests. Rate limited. Try after a while.",
+      "solution": "尝试其他API或直接从公司官网获取年报"
+    }
+  ],
+  "output_directory": "D:\\panze（用户分身）\\user\\trae\\file"
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "skills": {
+    "data-spider": {
+      "name": "Data Spider",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=data-spider",
+      "source": "skillhub",
+      "version": "1.1.0"
+    },
+    "data-analysis-workflow": {
+      "name": "Data Analysis Workflow",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=data-analysis-workflow",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "tushare-data": {
+      "name": "tushare",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=tushare-data",
+      "source": "skillhub",
+      "version": "1.1.16"
+    },
+    "mx-finance-data": {
+      "name": "All-Market Financial Data Hub",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=mx-finance-data",
+      "source": "skillhub",
+      "version": "1.0.11"
+    },
+    "mx-macro-data": {
+      "name": "Global Macro Database Assistant",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=mx-macro-data",
+      "source": "skillhub",
+      "version": "1.0.12"
+    },
+    "data-extractor": {
+      "name": "Data Extractor",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=data-extractor",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "data-processing-script-generator": {
+      "name": "数据处理脚本生成器",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=data-processing-script-generator",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "data-visualization-studio": {
+      "name": "Data Visualization Studio",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=data-visualization-studio",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "summarize": {
+      "name": "Summarize",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=summarize",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "pdf-ocr-skill": {
+      "name": "pdf-ocr",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=pdf-ocr-skill",
+      "source": "skillhub",
+      "version": "2.2.0"
+    }
+  }
+}

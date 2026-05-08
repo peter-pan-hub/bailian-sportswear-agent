@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skills": {
+    "self-improving-agent": {
+      "name": "self-improving-agent",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=self-improving-agent",
+      "source": "skillhub",
+      "version": "1.0.11"
+    },
+    "self-improving": {
+      "name": "Self-Improving + Proactive Agent",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=self-improving",
+      "source": "skillhub",
+      "version": "1.2.16"
+    },
+    "adaptive-learning-agents": {
+      "name": "Self Improvement For All",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=adaptive-learning-agents",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "self-evolving": {
+      "name": "Self-Evolving",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=self-evolving",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "proactive-agent": {
+      "name": "Proactive Agent",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=proactive-agent",
+      "source": "skillhub",
+      "version": "3.1.0"
+    },
+    "claude-agent-team-workflows": {
+      "name": "Agent Team Workflows",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=claude-agent-team-workflows",
+      "source": "skillhub",
+      "version": "0.1.0"
+    },
+    "aws-strands": {
+      "name": "Strands",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=aws-strands",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "baml-codegen": {
+      "name": "baml-codegen",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=baml-codegen",
+      "source": "skillhub",
+      "version": "2.0.0"
+    },
+    "ontology": {
+      "name": "Ontology",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=ontology",
+      "source": "skillhub",
+      "version": "0.1.2"
+    }
+  }
+}
